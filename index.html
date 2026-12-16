@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Udan Tashtari</title>
+<meta name="description" content="What the Udan Tashtari order till app stores, where it goes, and how to have it deleted.">
+<style>
+  :root { --brand:#8C1726; --deep:#540A17; --cream:#FDF7EF; --ink:#2B2320; --muted:#7A6257; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--cream); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  header { background:var(--brand); color:var(--cream); padding:34px 24px 30px; }
+  .wrap { max-width:720px; margin:0 auto; }
+  .mark { display:flex; align-items:center; gap:12px; }
+  .saucer { width:34px; height:34px; flex:none; }
+  header .name { font:600 15px/1 Georgia,serif; letter-spacing:.16em; text-transform:uppercase; }
+  header h1 { margin:18px 0 0; font:700 30px/1.15 Georgia,"Times New Roman",serif; }
+  header .updated { margin:10px 0 0; color:#F3CFD5; font-size:14px; }
+  main { padding:32px 24px 64px; }
+  h2 {
+    margin:34px 0 10px; font:700 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    letter-spacing:.13em; text-transform:uppercase; color:var(--brand);
+  }
+  h2:first-of-type { margin-top:6px; }
+  p { margin:0 0 14px; }
+  ul { margin:0 0 14px; padding-left:20px; }
+  li { margin:0 0 8px; }
+  a { color:var(--brand); }
+  footer { border-top:1px solid #E7D9C9; padding-top:18px; margin-top:34px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mark">
+      <svg class="saucer" viewBox="0 0 108 108" aria-hidden="true">
+        <path fill="#FFE2AA" d="M47,62 L61,62 L67,80 L41,80 Z"/>
+        <path fill="#FDF7EF" d="M36,58 L72,58 A18,7 0 0 1 36,58 Z"/>
+        <path fill="#FDF7EF" d="M43,50 A11,9 0 0 1 65,50 Z"/>
+        <path fill="#8C1726" d="M47,53 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"/>
+        <path fill="#8C1726" d="M54,54 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0"/>
+        <path fill="#8C1726" d="M61,53 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"/>
+      </svg>
+      <span class="name">Udan Tashtari</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated 16 December 2026</p>
+  </div>
+</header>
+<main class="wrap">
+<p>Udan Tashtari (&quot;the app&quot;) is a staff order-taking app for the Udan Tashtari food cart. This policy explains what the app stores and where it goes. It is deliberately short, because the app collects very little.</p>
+<h2>Who this applies to</h2>
+<p>The app is used by the cart&#x27;s own staff. You cannot create an account from the app itself: a phone is added with an invite code issued by the cart owner. If you have not been invited, you will not be able to sign in.</p>
+<h2>What the app stores</h2>
+<p>On the phone:</p>
+<ul>
+  <li>The order you just took, and the history of previous orders.</li>
+  <li>A session token issued by the server when you sign in, so you do not have to type your PIN again.</li>
+  <li>A random device identifier the app generates itself, and your device&#x27;s manufacturer and model (for example &quot;Google Pixel 9a&quot;), used only to label which phone took which order.</li>
+</ul>
+<p>On the cart&#x27;s server (a Supabase-hosted PostgreSQL database):</p>
+<ul>
+  <li>Your name, as you typed it when you joined.</li>
+  <li>Your 4-digit PIN, stored only as a one-way password hash. The PIN itself is never stored, and it is never sent anywhere except to the server to be checked when you sign in.</li>
+  <li>Orders: the items, quantities, prices, daily token, timestamps, and whether the order is complete.</li>
+  <li>Corrections to a day&#x27;s takings and expense entries, with the reason you typed.</li>
+  <li>The name of the cart you work for, and the device identifier and model described above.</li>
+</ul>
+<h2>What the app does not collect</h2>
+<p>No location, no contacts, no photos or files, no camera or microphone, no calendar, no SMS, no health data, no advertising identifier, and no analytics or crash-reporting SDK. The app has no ads.</p>
+<h2>Why it is stored</h2>
+<p>Only to run the till: so two phones can share one set of orders, so the day&#x27;s takings survive a lost or restarted phone, and so the owner can see the day&#x27;s sales, expenses and profit.</p>
+<h2>Who can see it</h2>
+<p>The cart owner and authorised staff of that cart, through the app. Data is held by Supabase, which provides the database the cart uses, acting on the cart&#x27;s instructions. Nothing is sold, rented or shared for advertising, and no third party has access for its own purposes.</p>
+<p>All traffic between the app and the server is encrypted with HTTPS.</p>
+<h2>How long it is kept</h2>
+<p>Orders and expenses are kept for the cart&#x27;s own records. Deleting the app removes everything stored on the phone. To have your staff record and its orders deleted from the server, email the address below and it will be removed.</p>
+<h2>Children</h2>
+<p>The app is a business tool for the cart&#x27;s staff and is not directed at children. It is not intended for anyone under 18.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes with it.</p>
+<h2>Contact</h2>
+<p><a href="mailto:akshaychandra@gmail.com">akshaychandra@gmail.com</a></p>
+<footer>Udan Tashtari, Delhi, India.</footer>
+</main>
+</body>
+</html>
